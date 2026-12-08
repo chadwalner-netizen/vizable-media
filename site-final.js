@@ -3,9 +3,9 @@
   const config = window.VIZABLE_CONFIG || { formEndpoint: '', checkoutLinks: {} };
   const byId = id => document.getElementById(id);
   const priceData = {
-    'starter-monthly': {name:'Starter',mode:'Monthly Subscription',price:'$59/month',setup:'$184',due:'$184'},
-    'business-monthly': {name:'Business',mode:'Monthly Subscription',price:'$79/month',setup:'$254',due:'$254'},
-    'premium-monthly': {name:'Premium',mode:'Monthly Subscription',price:'$99/month',setup:'$396',due:'$396'},
+    'starter-monthly': {name:'Starter',mode:'Monthly Subscription',price:'$39.95/month',setup:'$99',due:'$99'},
+    'business-monthly': {name:'Business',mode:'Monthly Subscription',price:'$39.95/month',setup:'$199',due:'$199'},
+    'premium-monthly': {name:'Premium',mode:'Monthly Subscription',price:'$39.95/month',setup:'$299',due:'$299'},
     'starter-onetime': {name:'Starter',mode:'One-Time Purchase',price:'$499',setup:'None',due:'$499'},
     'business-onetime': {name:'Business',mode:'One-Time Purchase',price:'$749',setup:'None',due:'$749'},
     'premium-onetime': {name:'Premium',mode:'One-Time Purchase',price:'$999',setup:'None',due:'$999'}
@@ -66,7 +66,7 @@
         const isMonthly = selectedPackage.endsWith('-monthly');
         const setupRow = byId('checkout-setup').parentElement;
         setupRow.hidden = !isMonthly;
-        setupRow.querySelector('dt').textContent = 'Initial 90-day package';
+        setupRow.querySelector('dt').textContent = 'One-time setup fee';
         byId('checkout-price').parentElement.querySelector('dt').textContent = isMonthly ? 'Ongoing plan price' : 'Website purchase';
         byId('checkout-subscription-note').hidden = !isMonthly;
         const ownershipNote = byId('checkout-ownership-note');
