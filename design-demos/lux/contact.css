@@ -1,0 +1,65 @@
+/* Contact-only styles: Home and Services remain unchanged. */
+.contact-page .subhero{background:linear-gradient(90deg,rgba(19,24,31,.94),rgba(19,24,31,.70) 45%,rgba(19,24,31,.16)),url('assets/contact-hero.webp') center 46%/cover no-repeat;padding:clamp(55px,6vw,95px) 0}
+.contact-page .subhero p:not(.eyebrow){max-width:580px;font-size:21px;line-height:1.6}
+.contact-page .contactgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:clamp(30px,5vw,80px);align-items:start}
+.contact-page aside{padding:20px 0}.contact-page aside>p:not(.eyebrow){max-width:390px;line-height:1.65;font-size:18px;margin:12px 0 28px}
+.contact-detail{display:flex;align-items:center;gap:18px;margin:25px 0;color:#1c2026}.contact-detail svg{width:38px;height:38px;flex:none;color:var(--vm-a66d3e, #a66d3e)}.contact-detail span{display:block;font-size:15px}.contact-page .bigphone{font-size:clamp(25px,2.4vw,36px);margin:4px 0;color:var(--vm-925b30, #925b30);text-decoration:none}.contact-detail p{margin:4px 0}.contact-detail strong{font-size:19px}
+.contact-page form{padding:clamp(22px,3vw,44px);background:var(--vm-f4f2ef, #f4f2ef);border:1px solid var(--vm-e6e0d9, #e6e0d9);border-radius:14px}.contact-page form label{font-size:16px;font-weight:600;display:block;margin-bottom:18px}.contact-page .fields{gap:0 20px}.contact-page input:not(.trap),.contact-page select,.contact-page textarea{min-height:52px;border:1px solid var(--vm-d0c8bf, #d0c8bf);border-radius:8px;background:white;padding:12px 14px;box-sizing:border-box;font-weight:400}.contact-page textarea{min-height:145px;resize:vertical}.contact-page :is(input,select,textarea):focus{outline:2px solid var(--vm-b98049, #b98049);outline-offset:2px}.contact-page form .btn{font-size:19px;padding:17px 27px}.contact-page #status{font-size:13px;line-height:1.5;margin-top:14px}
+@media(max-width:800px){.contact-page .contactgrid{grid-template-columns:1fr;gap:20px}.contact-page .subhero{background-position:60% center}.contact-page aside{padding:0}.contact-page .fields{grid-template-columns:1fr}.contact-page form .btn{width:100%}}
+
+.contact-page .contact-detail svg{width:47px;height:47px}.contact-page .contact-detail span{font-size:18px}.contact-page .contact-detail strong{font-size:24px}.contact-page .contact-detail p{font-size:20px}.contact-page .bigphone{font-size:clamp(28px,3vw,45px)}.contact-page aside>p.contact-note{font-size:19px;max-width:430px;margin-top:30px}.contact-page form label{font-size:18px}.contact-page form .btn{font-size:23px;padding:21px 34px}.contact-page .subhero .eyebrow{color:var(--vm-e0aa76, #e0aa76)}
+@media(max-width:800px){.contact-page .contact-detail strong{font-size:21px}.contact-page form .btn{font-size:20px;padding:18px 20px}}
+
+/* V6.5 contact refinements */
+.contact-page .subhero p:not(.eyebrow){max-width:850px}.contact-page .contact-detail{gap:12px;margin:24px 0;align-items:center}.contact-page .contact-detail svg{margin-left:-3px}.contact-page .bigphone{margin:0}.contact-page .contact-photo{width:100%;max-width:560px;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-top:28px;height:auto}.contact-page aside{min-width:0}
+@media(max-width:800px){.contact-page .contact-photo{max-width:none;margin-bottom:10px}}
+
+/* V6.6: coordinated contact cards */
+.contact-page .contactgrid{grid-template-columns:minmax(0,42fr) minmax(0,58fr);gap:clamp(22px,3vw,48px);align-items:stretch}
+.contact-page .contactgrid>aside{box-sizing:border-box;display:flex;flex-direction:column;align-items:center;text-align:center;background:var(--vm-f4f2ef, #f4f2ef);border:1px solid var(--vm-e6e0d9, #e6e0d9);border-radius:14px;padding:clamp(22px,3vw,44px);min-width:0}
+.contact-page aside>p:not(.eyebrow){margin:12px auto 20px;max-width:390px}
+.contact-page .contact-detail{justify-content:center;gap:12px;margin:16px 0;width:100%;text-align:center}
+.contact-page .contact-detail svg{margin-left:0;width:clamp(28px,3vw,42px);height:clamp(28px,3vw,42px)}
+.contact-page .bigphone{font-size:clamp(23px,2.5vw,39px);white-space:nowrap}
+.contact-page .contact-detail:first-of-type{padding-bottom:22px;border-bottom:1px solid var(--vm-d8cec1, #d8cec1)}
+.contact-page .contact-photo{display:block;width:100%;max-width:none;margin-top:auto;aspect-ratio:16/9;object-fit:cover;height:auto}
+.contact-page .contact-detail:last-of-type{margin-bottom:26px}
+@media(max-width:800px){.contact-page .contactgrid{grid-template-columns:1fr;gap:20px}.contact-page .contact-photo{margin:12px 0 0}.contact-page .bigphone{font-size:clamp(23px,5vw,36px)}}
+
+/* V7.6 mobile Contact refinements */
+.contact-mobile-intro{display:none}
+@media(max-width:560px){
+.contact-desktop-intro{display:none}.contact-mobile-intro{display:inline}
+.contact-page .subhero{text-align:center;min-height:365px;display:flex;align-items:center;box-sizing:border-box;padding:48px 0}
+.contact-page .subhero h1{font-size:clamp(30px,8.5vw,49px);line-height:1.08}
+.contact-page .subhero p:not(.eyebrow){margin:18px auto 0;max-width:38ch;font-size:18px;line-height:1.5}
+.contact-page main>.section{padding:36px 0 30px}
+.contact-page .bigphone{font-size:clamp(27px,6vw,43px)}
+.contact-page .contact-detail svg{width:33px;height:33px}
+.contact-page aside>p:not(.eyebrow){margin-bottom:12px}
+.contact-page .contact-detail{margin:12px 0}
+.contact-page .contact-detail:last-of-type{margin-bottom:14px}
+.contact-page form h2{text-align:center}
+.contact-page form label{margin-bottom:14px}
+.contact-page form .btn{width:100%}
+}
+
+/* V7.7: mobile Contact hero only */
+@media(max-width:560px){
+ .contact-page .subhero{background-image:linear-gradient(90deg,rgba(19,24,31,.94),rgba(19,24,31,.76) 45%,rgba(19,24,31,.24)),url('assets/contact-hero.webp');padding:42px 0}
+ .contact-page .subhero .wrap{width:calc(100% - 32px);max-width:520px}
+ .contact-page .subhero h1{font-size:clamp(32px,9.65vw,56px);line-height:1.08;letter-spacing:-.045em;text-shadow:0 2px 12px #0005}
+ .contact-page .subhero .eyebrow{margin-bottom:20px}
+ .contact-page .subhero p:not(.eyebrow){font-size:18px;line-height:1.45;max-width:42ch;margin:18px auto 0}
+}
+
+@media(max-width:800px){.contact-page .subhero p:not(.eyebrow){font-size:18px}}
+
+/* Accessible form feedback, shown only after interaction. */
+.contact-page #status:empty{margin:0;padding:0;border:0}
+.contact-page #status:not(:empty){font-size:16px;line-height:1.5;margin:16px 0 0}
+.contact-page #status.is-success{display:flex;align-items:flex-start;gap:12px;padding:16px;background:#edf6ee;color:#245a36;border:1px solid #a9c9ae;border-radius:9px;text-align:left}
+.contact-page #status.is-success svg{width:30px;height:30px;flex:0 0 30px;margin-top:2px}
+.contact-page #status.is-success strong{display:block;font-size:19px;line-height:1.3;margin-bottom:4px}
+.contact-page #status.is-success span span{display:block}
+.contact-page #status.is-error{padding:14px;border:1px solid #d6a29a;background:#fff1ee;color:#8b3025;border-radius:9px}
