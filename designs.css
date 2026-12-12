@@ -89,3 +89,57 @@ main.design-page .design-bottom .design-cta{font-size:20px!important}
 
 /* V6.5: center the mobile steps as one aligned group. */
 @media(max-width:700px){main.design-page .design-steps{width:max-content;max-width:100%;margin-left:auto;margin-right:auto;align-items:flex-start}}
+
+/* V7 gallery */
+main.design-page .design-grid[data-density="full"]{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1440px;gap:22px}main.design-page .design-card img{aspect-ratio:16/10;object-fit:contain;background:#eef1f1}main.design-page .design-info{padding:16px 18px}main.design-page .design-info h2{font-size:23px!important}main.design-page .design-info .design-cta{margin-top:12px;padding:10px} @media(max-width:1023px){main.design-page .design-grid[data-density="full"]{grid-template-columns:repeat(2,minmax(0,1fr))}} @media(max-width:600px){main.design-page .design-grid[data-density="full"]{grid-template-columns:1fr}} #gallery-dialog{width:min(1100px,94vw);max-height:92vh;overflow:auto;border:0;border-radius:15px;padding:16px;background:white;color:#0b162a;box-shadow:0 20px 70px #0006}#gallery-dialog::backdrop{background:#071827c9}.gallery-dialog-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.gallery-dialog-head h2{margin:0;font-size:24px}.gallery-dialog-head button{font-size:30px;background:transparent;border:0;cursor:pointer;color:#0b162a}#gallery-image{display:block;width:100%;height:auto;max-height:65vh;object-fit:contain}.gallery-dialog-bottom{display:flex;align-items:center;justify-content:space-between;gap:15px}.gallery-dialog-bottom .design-cta{margin:0;white-space:nowrap}@media(max-width:600px){.gallery-dialog-bottom{display:block}.gallery-dialog-bottom .design-cta{margin-top:12px}}
+
+/* V7.1: intrinsic image height, larger preview, matching pricing palette. */
+main.design-page .design-card > a.gallery-open{display:block;height:auto;min-height:0;aspect-ratio:auto;padding:8px 8px 0;background:#fff;}
+main.design-page .design-card > a.gallery-open img{display:block;width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:16/10;object-fit:contain;background:transparent;}
+main.design-page .design-price-panel{background:#e0f4f0;border-color:#b3d2cc;}
+#gallery-dialog{box-sizing:border-box;width:95vw;max-width:none;max-height:96vh;max-height:96dvh;padding:12px 16px;}
+#gallery-dialog[open]{display:flex;flex-direction:column;gap:8px;}
+.gallery-dialog-head{flex:none;margin:0;}
+#gallery-image{width:100%;height:auto;min-height:0;max-height:calc(96vh - 125px);max-height:calc(96dvh - 125px);object-fit:contain;flex:0 1 auto;}
+.gallery-dialog-bottom{flex:none;}
+.gallery-dialog-bottom p{margin:0;}
+@media(max-width:600px){#gallery-dialog{width:96vw;padding:10px;}#gallery-image{max-height:calc(96dvh - 190px);} .gallery-dialog-bottom .design-cta{display:block;}}
+
+/* V7.2: compact card labels and restrained comic-inspired price accents. */
+main.design-page .design-info{padding:9px 16px 13px;}
+main.design-page .design-info h2.design-card-title{display:flex;align-items:baseline;gap:9px;margin:0;font-size:20px!important;line-height:1.25!important;letter-spacing:-.3px;flex-wrap:wrap;}
+main.design-page .design-info .design-card-title small{font:800 13px/1.2 Arial,sans-serif;letter-spacing:.04em;color:#c65a43!important;white-space:nowrap;}
+main.design-page .design-info .design-cta{margin-top:9px;}
+main.design-page .design-card > a.gallery-open{cursor:zoom-in;}
+main.design-page .design-card > a.gallery-open:focus-visible{outline:3px solid #c65a43;outline-offset:-4px;}
+
+
+
+@media(max-width:600px){main.design-page .design-info h2.design-card-title{font-size:19px!important;}}
+
+/* V7.3: centered design labels and modern price typography. */
+main.design-page .design-info h2.design-card-title{justify-content:center;align-items:center;text-align:center;gap:10px;font-size:21px!important;letter-spacing:-.3px;}
+main.design-page .design-info .design-card-title small{font-size:13px;padding-right:10px;border-right:1px solid #c9d2d2;}
+main.design-page .design-price-panel>strong.price-highlight{display:flex;justify-content:center;align-items:center;min-height:100px;margin:5px auto 3px;font-size:clamp(48px,5.4vw,70px);line-height:1.15;letter-spacing:-1.5px;color:#d65c43;}
+main.design-page .price-highlight>span{position:relative;isolation:isolate;white-space:nowrap;}
+
+@media(max-width:600px){main.design-page .design-info h2.design-card-title{font-size:21px!important;}main.design-page .design-price-panel>strong.price-highlight{font-size:58px;min-height:88px;}}
+
+
+/* V7.6: restore aqua pricing with a simple underline. */
+main.design-page .design-price-panel{background:#e0f4f0;border-color:#b3d2cc;}
+main.design-page .design-price-panel>strong.price-highlight{color:#d65c43;}
+main.design-page .design-price-panel>strong.price-highlight>span{color:inherit;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px;text-decoration-color:#d65c43;}
+
+/* V8 pilot */
+.style-filter{display:flex;justify-content:center;align-items:center;gap:10px;margin:12px auto 8px;flex-wrap:wrap;font-size:14px;font-weight:700}.style-filter select{font:inherit;color:#192536;background:white;border:1px solid #b3d2cc;border-radius:8px;padding:9px 30px 9px 12px;max-width:100%}.design-card[hidden],#gallery-customize[hidden]{display:none!important}#gallery-customize{background:#233d54;white-space:nowrap;margin:0}.gallery-dialog-bottom{flex-wrap:wrap}.gallery-dialog-bottom p{flex:1 1 240px}main.design-page .design-price-panel>strong.price-highlight>span{text-decoration-skip-ink:none}
+
+/* V9.10: bright pricing and founder portrait. */
+main.design-page .design-price-panel>strong.price-highlight{color:#ff6600!important;-webkit-text-fill-color:#ff6600!important;}
+main.design-page .design-price-panel>strong.price-highlight>span{color:#ff6600!important;-webkit-text-fill-color:#ff6600!important;text-decoration-color:#ff6600!important;}
+main.design-page .design-heading{position:relative;}
+.design-hero-founder{display:none;}
+@media(min-width:1450px){main.design-page .design-heading{padding-left:210px;padding-right:210px;} .design-hero-founder{display:flex;position:absolute;right:clamp(24px,3.2vw,64px);top:50%;transform:translateY(-50%);width:180px;margin:0;flex-direction:column;align-items:center;gap:7px;color:white;text-align:center;} .design-hero-founder img{width:150px;height:150px;object-fit:contain;filter:drop-shadow(0 4px 9px #0004);} .design-hero-founder figcaption{display:grid;gap:3px;font-size:15px;line-height:1.25;} .design-hero-founder figcaption span{font-size:12px;color:#e4e8ef;}}
+
+/* V9.11: keep founder portrait adjacent to hero copy, without overlap. */
+@media(min-width:1450px){main.design-page .design-heading{display:flex;align-items:center;justify-content:center;gap:36px;padding-left:24px;padding-right:24px;} .design-hero-copy{flex:0 1 1160px;min-width:0;} main.design-page .design-heading h1{font-size:clamp(46px,3.65vw,61px)!important;} .design-hero-founder{position:static;transform:none;flex:0 0 180px;width:180px;} .design-hero-founder img{width:173px;height:173px;}}

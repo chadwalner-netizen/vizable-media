@@ -160,7 +160,10 @@
     };
     buttons.forEach(b => b.addEventListener('click',() => setMode(b.dataset.contactMode)));
     const contactParams = new URLSearchParams(window.location.search);
-    if (contactParams.get('interest') === 'homepage-concept') {
+    if (contactParams.get('design')) {
+      setMode('message');
+      message.value = 'I am interested in website design ' + contactParams.get('design').slice(0,100) + '. My preferred colors are: ' + ['primary','accent','surface'].map(k=>{const v=contactParams.get(k);return /^#[0-9a-f]{6}$/i.test(v||'')?k+' '+v:''}).filter(Boolean).join(', ');
+    } else if (contactParams.get('interest') === 'homepage-concept') {
       setMode('message');
       message.value = "I'd like a free homepage concept for my business.";
     } else {
